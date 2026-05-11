@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saniya Kumari | Portfolio</title>
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; margin:0; padding:0; background:#f4f6f9; color:#333; }
+    header { background:#2c3e50; color:#fff; padding:40px; text-align:center; }
+    header h1 { margin:0; font-size:2.5em; }
+    nav { background:#34495e; padding:10px; text-align:center; }
+    nav a { color:#fff; margin:0 15px; text-decoration:none; font-weight:bold; }
+    nav a:hover { color:#1abc9c; }
+    section { padding:60px 20px; max-width:1000px; margin:auto; }
+    h2 { color:#2c3e50; margin-bottom:20px; }
+    .skills { display:flex; flex-wrap:wrap; gap:20px; }
+    .skill { flex:1; min-width:200px; }
+    .progress { background:#ddd; border-radius:20px; overflow:hidden; }
+    .progress-bar { height:20px; background:#1abc9c; width:0; transition:width 2s; }
+    .projects { display:flex; flex-wrap:wrap; gap:20px; }
+    .card { background:#fff; padding:20px; border-radius:10px; box-shadow:0 4px 6px rgba(0,0,0,0.1); flex:1; min-width:250px; transition:transform 0.3s; }
+    .card:hover { transform:scale(1.05); }
+    footer { background:#2c3e50; color:#fff; text-align:center; padding:20px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Saniya Kumari</h1>
+  <p>Software Quality Engineer</p>
+  <p><a href="mailto:saniyakashyap2810@gmail.com" style="color:#1abc9c;">Email</a> | 
+     <a href="https://linkedin.com/in/saniya-kumari" style="color:#1abc9c;">LinkedIn</a></p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#education">Education</a>
+  <a href="#certifications">Certifications</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>Results-driven Software Quality Engineer with 4+ years of experience in manual and automation testing across banking and finance domains. Skilled in Selenium, API testing, JMeter, and defect management tools like JIRA and Rally. Currently working at Infosys on American Express account modules.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill">
+      <p>Selenium WebDriver (Java)</p>
+      <div class="progress"><div class="progress-bar" style="width:90%"></div></div>
+    </div>
+    <div class="skill">
+      <p>API Testing (Postman, SOAP UI)</p>
+      <div class="progress"><div class="progress-bar" style="width:85%"></div></div>
+    </div>
+    <div class="skill">
+      <p>Performance Testing (JMeter)</p>
+      <div class="progress"><div class="progress-bar" style="width:80%"></div></div>
+    </div>
+    <div class="skill">
+      <p>Defect Management (JIRA, Rally)</p>
+      <div class="progress"><div class="progress-bar" style="width:95%"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <h3>Infosys Pvt Ltd | Software Quality Engineer (2022 – Present)</h3>
+  <ul>
+    <li>Performed end-to-end testing of American Express account modules.</li>
+    <li>Designed and executed functional, regression, and negative test scenarios.</li>
+    <li>Collaborated with developers to reduce production risks and defects.</li>
+    <li>Expanded into automation, API, and performance testing.</li>
+  </ul>
+  <h3>Promatics Technologies | Software Developer Trainee (2021 – 2022)</h3>
+  <ul>
+    <li>Hands-on experience in Angular, Java, debugging, Git, and Agile collaboration.</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>Automation Framework</h3>
+      <p>Developed Selenium + TestNG framework for regression testing, reducing manual effort by 30%.</p>
+    </div>
+    <div class="card">
+      <h3>API Validation Suite</h3>
+      <p>Created Postman collections for REST API validation, ensuring compliance with business rules.</p>
+    </div>
+    <div class="card">
+      <h3>Performance Benchmarking</h3>
+      <p>Used JMeter to simulate load and measure application performance under stress conditions.</p>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <ul>
+    <li>MCA – Uttaranchal University (2023 – 2025)</li>
+    <li>BCA – Panjab University (2018 – 2021)</li>
+  </ul>
+</section>
+
+<section id="certifications">
+  <h2>Certifications</h2>
+  <ul>
+    <li>Selenium WebDriver with Java (Udemy)</li>
+    <li>Prompt Engineering Training</li>
+    <li>GitHub Copilot for Automation Testing</li>
+    <li>Apache JMeter Performance Testing</li>
+    <li>Infosys Internal QA / Agile Programs</li>
+  </ul>
+</section>
+
+<section id="resume">
+  <h2>Resume</h2>
+  <p>You can download my latest resume here:</p>
+  <a href="Resume_Saniya_Kumari.pdf" download 
+     style="background:#1abc9c;color:#fff;padding:12px 25px;
+            border:none;border-radius:5px;text-decoration:none;
+            font-weight:bold;display:inline-block;">
+    📄 Download Resume
+  </a>
+</section>
+
+
+<footer>
+  <p>Languages: English (Fluent), Hindi (Native)</p>
+  <p>&copy; 2026 Saniya Kumari</p>
+</footer>
+
+<script>
+  // Animate progress bars on scroll
+  const progressBars = document.querySelectorAll('.progress-bar');
+  window.addEventListener('scroll', () => {
+    progressBars.forEach(bar => {
+      const rect = bar.getBoundingClientRect();
+      if (rect.top < window.innerHeight) {
+        bar.style.width = bar.getAttribute('style').split(':')[1];
+      }
+    });
+  });
+
+  // Smooth scrolling
+  document.querySelectorAll('nav a').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  //resume alert
+    const resumeBtn = document.querySelector('#resume a');
+  resumeBtn.addEventListener('click', () => {
+    alert("Thanks for downloading my resume!");
+  });
+</script>
+
+</body>
+</html>
